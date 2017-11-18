@@ -1,3 +1,11 @@
+Have now submitted issues/PRs for the below:
+
+ * "[Running via a Python 2 interpreter fails in a non-obvious way](https://github.com/dgonner/gerber2png.py/issues/1)" / "[Modification to enable script to run correctly under Python 2.](https://github.com/dgonner/gerber2png.py/pull/2)"
+
+ * "[Circular board outlines are not supported ](https://github.com/dgonner/gerber2png.py/issues/3)" "[Enable circular board outlines to be processed correctly.](https://github.com/dgonner/gerber2png.py/pull/4)"
+
+----
+
 Dumping a couple of patches here (Python 2 support & Circle board edges):
 
 ```
